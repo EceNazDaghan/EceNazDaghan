@@ -29,6 +29,18 @@ eliminations using a circular singly linked list.
 
 [View project](https://github.com/EceNazDaghan/multiplayer-board-game)
 
+## Community & Team Experience
+
+### Software Team Member — GDG on Campus, Yaşar University
+
+I contribute to the club’s shared codebase by investigating assigned
+GitHub issues and submitting fixes through pull requests.
+
+I use AI-assisted development tools to support my workflow while
+building my understanding of the codebase and the changes I submit.
+
+[View my pull requests](https://github.com/GDG-Yasar-Software-Team/core/pulls?q=is%3Apr+author%3AEceNazDaghan)
+
 ## Technologies Used
 Python · C++ · SQL · Flask · MySQL · Git · Visual Studio
 
