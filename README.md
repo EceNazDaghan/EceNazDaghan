@@ -1,17 +1,24 @@
 # Ece Naz Dağhan
 
-Computer Engineering student at Yaşar University, building projects
-with Python, C++ and SQL.
+Computer Engineering student at Yaşar University, building projects with Python, C++ and SQL.
 
-My coursework includes relational database design, data structures
-and application development. I use this profile to share my projects,
-document technical decisions and track my progress.
+My coursework includes relational database design, data structures and application development. I use this profile to share my projects, document technical decisions and track my progress.
+
+## Community & Team Experience
+
+### Software Team Member — GDG on Campus, Yaşar University
+
+I contribute to the club’s shared codebase by investigating assigned GitHub issues and submitting fixes through pull requests.
+
+I use AI-assisted development tools to investigate issues and support implementation while developing my understanding of the codebase.
+
+[View my pull requests](https://github.com/GDG-Yasar-Software-Team/core/pulls?q=is%3Apr+author%3AEceNazDaghan)
 
 ## Featured Projects
 
 ### Course Management System
-A Flask and MySQL application for assignment submissions,
-grading and course polls.
+
+A Flask and MySQL application for assignment submissions, grading and course polls.
 
 - Relational database design, stored procedures, views and triggers
 - Transaction-based grading and role-based access
@@ -20,8 +27,8 @@ grading and course polls.
 [View project](https://github.com/EceNazDaghan/course-management-system)
 
 ### Multiplayer Board Game Manager
-A C++17 console application that manages player turns and
-eliminations using a circular singly linked list.
+
+A C++17 console application that manages player turns and eliminations using a circular singly linked list.
 
 - Manual and automatic dice modes
 - Elimination history, pause/resume and input validation
@@ -29,20 +36,10 @@ eliminations using a circular singly linked list.
 
 [View project](https://github.com/EceNazDaghan/multiplayer-board-game)
 
-## Community & Team Experience
-
-### Software Team Member — GDG on Campus, Yaşar University
-
-I contribute to the club’s shared codebase by investigating assigned
-GitHub issues and submitting fixes through pull requests.
-
-I use AI-assisted development tools to support my workflow while
-building my understanding of the codebase and the changes I submit.
-
-[View my pull requests](https://github.com/GDG-Yasar-Software-Team/core/pulls?q=is%3Apr+author%3AEceNazDaghan)
-
 ## Technologies Used
+
 Python · C++ · SQL · Flask · MySQL · Git · Visual Studio
 
 ## Contact
+
 [LinkedIn](https://www.linkedin.com/in/ece-naz-daghan-839592400/)
